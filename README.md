@@ -48,3 +48,6 @@ Neon Grand Prix race bonus popup.
 Flows Penalty Cup demo (Flows Wave popup) - TEST ONLY, not CC0.
 - `pk-striker.glb`, `pk-keeper.glb`: Adobe Mixamo characters and animations (Remy, Adam), licensed to Flows for use inside its games; not for reuse or redistribution as standalone assets. To be moved to Flows-owned hosting before production.
 - `pk-crowd.webp`: original crowd photo generated for Flows with ChatGPT image generation.
+
+## penalty-cup-2d/
+Flows Penalty Cup 2D (PixiJS) - TEST ONLY. Stadium, net, posts, hero and sprite sheets pre-rendered from the 3D version (Adobe Mixamo characters/animations, licensed to Flows for use inside its games; crowd photo generated with ChatGPT). Move to Flows-owned hosting before production.
