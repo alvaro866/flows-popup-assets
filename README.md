@@ -43,3 +43,8 @@ Bonus mini-game popups (Jackal's Gold, Sky Jet, Safe Cracker, Croc Cups, Balloon
 Neon Grand Prix race bonus popup.
 - `*.webp`: original art generated for Flows with ChatGPT image generation (invented vehicles/liveries, no third-party marks); free to use in Flows popups.
 - `flows_logo_white.png`: Flows logo (own brand).
+
+## penalty-cup/
+Flows Penalty Cup demo (Flows Wave popup) - TEST ONLY, not CC0.
+- `pk-striker.glb`, `pk-keeper.glb`: Adobe Mixamo characters and animations (Remy, Adam), licensed to Flows for use inside its games; not for reuse or redistribution as standalone assets. To be moved to Flows-owned hosting before production.
+- `pk-crowd.webp`: original crowd photo generated for Flows with ChatGPT image generation.
