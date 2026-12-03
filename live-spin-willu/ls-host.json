@@ -1,0 +1,1 @@
+{"fw":768,"fh":1364,"seq":{"idle":{"f":"ls-v-idle.mp4","loop":true,"crop":[130,314,396,1032]},"welcome":{"f":"ls-v-welcome.mp4","loop":false,"crop":[130,226,620,1120]},"win":{"f":"ls-v-win.mp4","loop":false,"crop":[0,266,738,1080]},"lose":{"f":"ls-v-lose.mp4","loop":false,"crop":[58,310,608,1036]}},"feetY":1336,"headY":328,"midX":328}
